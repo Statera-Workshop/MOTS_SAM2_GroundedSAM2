@@ -1,0 +1,66 @@
+{
+ "tracker": "grounded_sam2",
+ "run": "kittimots_grounded_sam2",
+ "source": "kittimots",
+ "split": "val",
+ "detections": {
+  "model": "grounding-dino-tiny + sam2.1_hiera_large",
+  "text": "car. person.",
+  "step": 20,
+  "box_thr": 0.25,
+  "text_thr": 0.25
+ },
+ "tracker_ms": {
+  "median": 104.88152271719498,
+  "p95": 104.88152271719498,
+  "frames": 2981,
+  "note": "wall time per frame, whole pipeline"
+ },
+ "detector_ms": null,
+ "reid_ms": null,
+ "score_thr": null,
+ "causal_check": "OK",
+ "per_class": {
+  "car": {
+   "HOTA": 0.7325186715897052,
+   "DetA": 0.6836912101687311,
+   "AssA": 0.787714786851255,
+   "LocA": 0.9088264145214845,
+   "MOTA": 0.724623240752273,
+   "MOTP": 0.8967515478000518,
+   "IDF1": 0.8040418621436305,
+   "IDSW": 45,
+   "Frag": 57,
+   "GT_IDs": null,
+   "CLR_TP": 7230,
+   "CLR_FN": 799,
+   "CLR_FP": 1367
+  },
+  "pedestrian": {
+   "HOTA": 0.523752344003826,
+   "DetA": 0.38361512225787764,
+   "AssA": 0.7165025313712269,
+   "LocA": 0.871134930232995,
+   "MOTA": -0.1601434120107559,
+   "MOTP": 0.856030855075611,
+   "IDF1": 0.5604903536977492,
+   "IDSW": 37,
+   "Frag": 45,
+   "GT_IDs": null,
+   "CLR_TP": 3053,
+   "CLR_FN": 294,
+   "CLR_FP": 3552
+  }
+ },
+ "mean": {
+  "HOTA": 0.6281355077967656,
+  "DetA": 0.5336531662133044,
+  "AssA": 0.7521086591112409,
+  "LocA": 0.8899806723772398,
+  "MOTA": 0.28223991437075857,
+  "MOTP": 0.8763912014378314,
+  "IDF1": 0.6822661079206899,
+  "IDSW": 82,
+  "Frag": 102
+ }
+}
